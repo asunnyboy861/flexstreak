@@ -1,0 +1,750 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		6A78402B2F682410002299B7 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6A78402A2F682410002299B7 /* WidgetKit.framework */; };
+		6A78402D2F682410002299B7 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6A78402C2F682410002299B7 /* SwiftUI.framework */; };
+		6A78403E2F682411002299B7 /* FlexStreakWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 6A7840282F682410002299B7 /* FlexStreakWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		6A47A6BC2F67FACA003A0AA8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6A47A6A62F67FAC9003A0AA8 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6A47A6AD2F67FAC9003A0AA8;
+			remoteInfo = flexstreak;
+		};
+		6A47A6C62F67FACA003A0AA8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6A47A6A62F67FAC9003A0AA8 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6A47A6AD2F67FAC9003A0AA8;
+			remoteInfo = flexstreak;
+		};
+		6A78403C2F682411002299B7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6A47A6A62F67FAC9003A0AA8 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6A7840272F682410002299B7;
+			remoteInfo = FlexStreakWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		6A7840432F682411002299B7 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				6A78403E2F682411002299B7 /* FlexStreakWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		6A47A6AE2F67FAC9003A0AA8 /* flexstreak.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = flexstreak.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6A47A6BB2F67FACA003A0AA8 /* flexstreakTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = flexstreakTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		6A47A6C52F67FACA003A0AA8 /* flexstreakUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = flexstreakUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		6A7840282F682410002299B7 /* FlexStreakWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = FlexStreakWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		6A78402A2F682410002299B7 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		6A78402C2F682410002299B7 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		6A7840442F682477002299B7 /* FlexStreakWidgetExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = FlexStreakWidgetExtension.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		6A78403F2F682411002299B7 /* Exceptions for "FlexStreakWidget" folder in "FlexStreakWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 6A7840272F682410002299B7 /* FlexStreakWidgetExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		6A47A6B02F67FAC9003A0AA8 /* flexstreak */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = flexstreak;
+			sourceTree = "<group>";
+		};
+		6A47A6BE2F67FACA003A0AA8 /* flexstreakTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = flexstreakTests;
+			sourceTree = "<group>";
+		};
+		6A47A6C82F67FACA003A0AA8 /* flexstreakUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = flexstreakUITests;
+			sourceTree = "<group>";
+		};
+		6A78402E2F682410002299B7 /* FlexStreakWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				6A78403F2F682411002299B7 /* Exceptions for "FlexStreakWidget" folder in "FlexStreakWidgetExtension" target */,
+			);
+			path = FlexStreakWidget;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6A47A6AB2F67FAC9003A0AA8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6A47A6B82F67FACA003A0AA8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6A47A6C22F67FACA003A0AA8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6A7840252F682410002299B7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6A78402D2F682410002299B7 /* SwiftUI.framework in Frameworks */,
+				6A78402B2F682410002299B7 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		6A47A6A52F67FAC9003A0AA8 = {
+			isa = PBXGroup;
+			children = (
+				6A7840442F682477002299B7 /* FlexStreakWidgetExtension.entitlements */,
+				6A47A6B02F67FAC9003A0AA8 /* flexstreak */,
+				6A47A6BE2F67FACA003A0AA8 /* flexstreakTests */,
+				6A47A6C82F67FACA003A0AA8 /* flexstreakUITests */,
+				6A78402E2F682410002299B7 /* FlexStreakWidget */,
+				6A7840292F682410002299B7 /* Frameworks */,
+				6A47A6AF2F67FAC9003A0AA8 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6A47A6AF2F67FAC9003A0AA8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6A47A6AE2F67FAC9003A0AA8 /* flexstreak.app */,
+				6A47A6BB2F67FACA003A0AA8 /* flexstreakTests.xctest */,
+				6A47A6C52F67FACA003A0AA8 /* flexstreakUITests.xctest */,
+				6A7840282F682410002299B7 /* FlexStreakWidgetExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6A7840292F682410002299B7 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				6A78402A2F682410002299B7 /* WidgetKit.framework */,
+				6A78402C2F682410002299B7 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6A47A6AD2F67FAC9003A0AA8 /* flexstreak */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6A47A6CF2F67FACA003A0AA8 /* Build configuration list for PBXNativeTarget "flexstreak" */;
+			buildPhases = (
+				6A47A6AA2F67FAC9003A0AA8 /* Sources */,
+				6A47A6AB2F67FAC9003A0AA8 /* Frameworks */,
+				6A47A6AC2F67FAC9003A0AA8 /* Resources */,
+				6A7840432F682411002299B7 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6A78403D2F682411002299B7 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				6A47A6B02F67FAC9003A0AA8 /* flexstreak */,
+			);
+			name = flexstreak;
+			packageProductDependencies = (
+			);
+			productName = flexstreak;
+			productReference = 6A47A6AE2F67FAC9003A0AA8 /* flexstreak.app */;
+			productType = "com.apple.product-type.application";
+		};
+		6A47A6BA2F67FACA003A0AA8 /* flexstreakTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6A47A6D22F67FACA003A0AA8 /* Build configuration list for PBXNativeTarget "flexstreakTests" */;
+			buildPhases = (
+				6A47A6B72F67FACA003A0AA8 /* Sources */,
+				6A47A6B82F67FACA003A0AA8 /* Frameworks */,
+				6A47A6B92F67FACA003A0AA8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6A47A6BD2F67FACA003A0AA8 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				6A47A6BE2F67FACA003A0AA8 /* flexstreakTests */,
+			);
+			name = flexstreakTests;
+			packageProductDependencies = (
+			);
+			productName = flexstreakTests;
+			productReference = 6A47A6BB2F67FACA003A0AA8 /* flexstreakTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		6A47A6C42F67FACA003A0AA8 /* flexstreakUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6A47A6D52F67FACA003A0AA8 /* Build configuration list for PBXNativeTarget "flexstreakUITests" */;
+			buildPhases = (
+				6A47A6C12F67FACA003A0AA8 /* Sources */,
+				6A47A6C22F67FACA003A0AA8 /* Frameworks */,
+				6A47A6C32F67FACA003A0AA8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6A47A6C72F67FACA003A0AA8 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				6A47A6C82F67FACA003A0AA8 /* flexstreakUITests */,
+			);
+			name = flexstreakUITests;
+			packageProductDependencies = (
+			);
+			productName = flexstreakUITests;
+			productReference = 6A47A6C52F67FACA003A0AA8 /* flexstreakUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		6A7840272F682410002299B7 /* FlexStreakWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6A7840402F682411002299B7 /* Build configuration list for PBXNativeTarget "FlexStreakWidgetExtension" */;
+			buildPhases = (
+				6A7840242F682410002299B7 /* Sources */,
+				6A7840252F682410002299B7 /* Frameworks */,
+				6A7840262F682410002299B7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				6A78402E2F682410002299B7 /* FlexStreakWidget */,
+			);
+			name = FlexStreakWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = FlexStreakWidgetExtension;
+			productReference = 6A7840282F682410002299B7 /* FlexStreakWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6A47A6A62F67FAC9003A0AA8 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1630;
+				LastUpgradeCheck = 1630;
+				TargetAttributes = {
+					6A47A6AD2F67FAC9003A0AA8 = {
+						CreatedOnToolsVersion = 16.3;
+					};
+					6A47A6BA2F67FACA003A0AA8 = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = 6A47A6AD2F67FAC9003A0AA8;
+					};
+					6A47A6C42F67FACA003A0AA8 = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = 6A47A6AD2F67FAC9003A0AA8;
+					};
+					6A7840272F682410002299B7 = {
+						CreatedOnToolsVersion = 16.3;
+					};
+				};
+			};
+			buildConfigurationList = 6A47A6A92F67FAC9003A0AA8 /* Build configuration list for PBXProject "flexstreak" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 6A47A6A52F67FAC9003A0AA8;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 6A47A6AF2F67FAC9003A0AA8 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6A47A6AD2F67FAC9003A0AA8 /* flexstreak */,
+				6A47A6BA2F67FACA003A0AA8 /* flexstreakTests */,
+				6A47A6C42F67FACA003A0AA8 /* flexstreakUITests */,
+				6A7840272F682410002299B7 /* FlexStreakWidgetExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6A47A6AC2F67FAC9003A0AA8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6A47A6B92F67FACA003A0AA8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6A47A6C32F67FACA003A0AA8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6A7840262F682410002299B7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6A47A6AA2F67FAC9003A0AA8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6A47A6B72F67FACA003A0AA8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6A47A6C12F67FACA003A0AA8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6A7840242F682410002299B7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		6A47A6BD2F67FACA003A0AA8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6A47A6AD2F67FAC9003A0AA8 /* flexstreak */;
+			targetProxy = 6A47A6BC2F67FACA003A0AA8 /* PBXContainerItemProxy */;
+		};
+		6A47A6C72F67FACA003A0AA8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6A47A6AD2F67FAC9003A0AA8 /* flexstreak */;
+			targetProxy = 6A47A6C62F67FACA003A0AA8 /* PBXContainerItemProxy */;
+		};
+		6A78403D2F682411002299B7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6A7840272F682410002299B7 /* FlexStreakWidgetExtension */;
+			targetProxy = 6A78403C2F682411002299B7 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		6A47A6CD2F67FACA003A0AA8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = JP4TN5PTS3;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		6A47A6CE2F67FACA003A0AA8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = JP4TN5PTS3;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		6A47A6D02F67FACA003A0AA8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = flexstreak/flexstreak.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = JP4TN5PTS3;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.zzoutuo.flexstreak;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6A47A6D12F67FACA003A0AA8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = flexstreak/flexstreak.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = JP4TN5PTS3;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.zzoutuo.flexstreak;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		6A47A6D32F67FACA003A0AA8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = JP4TN5PTS3;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.zzoutuo.flexstreak.flexstreakTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/flexstreak.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/flexstreak";
+			};
+			name = Debug;
+		};
+		6A47A6D42F67FACA003A0AA8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = JP4TN5PTS3;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.zzoutuo.flexstreak.flexstreakTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/flexstreak.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/flexstreak";
+			};
+			name = Release;
+		};
+		6A47A6D62F67FACA003A0AA8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = JP4TN5PTS3;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.zzoutuo.flexstreak.flexstreakUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = flexstreak;
+			};
+			name = Debug;
+		};
+		6A47A6D72F67FACA003A0AA8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = JP4TN5PTS3;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.zzoutuo.flexstreak.flexstreakUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = flexstreak;
+			};
+			name = Release;
+		};
+		6A7840412F682411002299B7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = FlexStreakWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = JP4TN5PTS3;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FlexStreakWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = FlexStreakWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.zzoutuo.flexstreak.flexstreak.FlexStreakWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6A7840422F682411002299B7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = FlexStreakWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = JP4TN5PTS3;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FlexStreakWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = FlexStreakWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.zzoutuo.flexstreak.flexstreak.FlexStreakWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6A47A6A92F67FAC9003A0AA8 /* Build configuration list for PBXProject "flexstreak" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6A47A6CD2F67FACA003A0AA8 /* Debug */,
+				6A47A6CE2F67FACA003A0AA8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6A47A6CF2F67FACA003A0AA8 /* Build configuration list for PBXNativeTarget "flexstreak" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6A47A6D02F67FACA003A0AA8 /* Debug */,
+				6A47A6D12F67FACA003A0AA8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6A47A6D22F67FACA003A0AA8 /* Build configuration list for PBXNativeTarget "flexstreakTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6A47A6D32F67FACA003A0AA8 /* Debug */,
+				6A47A6D42F67FACA003A0AA8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6A47A6D52F67FACA003A0AA8 /* Build configuration list for PBXNativeTarget "flexstreakUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6A47A6D62F67FACA003A0AA8 /* Debug */,
+				6A47A6D72F67FACA003A0AA8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6A7840402F682411002299B7 /* Build configuration list for PBXNativeTarget "FlexStreakWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6A7840412F682411002299B7 /* Debug */,
+				6A7840422F682411002299B7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 6A47A6A62F67FAC9003A0AA8 /* Project object */;
+}
